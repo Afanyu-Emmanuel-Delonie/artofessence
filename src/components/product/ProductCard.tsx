@@ -12,7 +12,7 @@ export function ProductCard({ product }: { product: Product }) {
   const inCart = isInCart(product.handle);
 
   return (
-    <div className="group relative flex-shrink-0 w-56">
+    <div className="group relative flex-shrink-0 w-[45vw] sm:w-64 md:w-56">
       {/* Image */}
       <Link href={`/product/${product.handle}`} className="block">
         <div className="relative aspect-[3/4] bg-linen overflow-hidden mb-3">

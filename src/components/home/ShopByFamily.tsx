@@ -29,15 +29,15 @@ export function ShopByFamily() {
               />
             )}
 
-            <div className="relative z-20 p-5 md:p-6">
+            <div className="relative z-20 p-3 md:p-6">
               <h3 className="font-serif italic text-2xl md:text-3xl text-ivory mb-1">
                 {family.name}
               </h3>
               <p className="font-sans text-[11px] text-ivory/70 leading-relaxed hidden md:block">
                 {family.description}
               </p>
-              <span className="mt-3 inline-block font-sans text-[10px] uppercase tracking-[0.2em] text-champagne border-b border-champagne/50 pb-0.5">
-                Discover the Collection
+              <span className="mt-3 inline-block font-sans text-[10px] uppercase tracking-[0.2em] text-champagne border-b border-champagne/50 pb-0.5 whitespace-nowrap">
+                Discover Collection
               </span>
             </div>
           </Link>

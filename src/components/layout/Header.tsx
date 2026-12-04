@@ -53,7 +53,7 @@ export function Header() {
           )
         )}
       </nav>
-      <MobileMenu />
+      <MobileMenu scrolled={scrolled} />
 
       {/* Center: logo */}
       <Link href="/" className="flex justify-center">

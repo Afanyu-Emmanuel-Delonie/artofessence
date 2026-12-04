@@ -6,7 +6,7 @@ import { BrandStory } from "@/components/home/BrandStory";
 import { DiscoverySets } from "@/components/home/DiscoverySets";
 import { Testimonials } from "@/components/home/Testimonials";
 import { Consultation } from "@/components/home/Consultation";
-import { Newsletter } from "@/components/home/Newsletter";
+import { FAQ } from "@/components/home/FAQ";
 
 export default function Home() {
   return (
@@ -19,7 +19,7 @@ export default function Home() {
       <BrandStory />
       <Testimonials />
       <Consultation />
-      <Newsletter />
+      <FAQ />
     </main>
   );
 }

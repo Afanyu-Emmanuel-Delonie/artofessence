@@ -9,13 +9,13 @@ export function ProductGrid({ products }: { products: Product[] }) {
   const ref = useRef<HTMLDivElement>(null);
 
   const scroll = (dir: "left" | "right") => {
-    ref.current?.scrollBy({ left: dir === "left" ? -480 : 480, behavior: "smooth" });
+    ref.current?.scrollBy({ left: dir === "left" ? -300 : 300, behavior: "smooth" });
   };
 
   return (
-    <div className="page-px">
-      {/* Scrollable row */}
-      <div ref={ref} className="flex gap-6 overflow-x-auto pb-4 [scrollbar-width:none]">
+    <div className="overflow-hidden">
+      {/* Scrollable row: left-aligned to page margin, bleeds right */}
+      <div ref={ref} className="flex gap-6 overflow-x-auto pb-4 [scrollbar-width:none] pl-[var(--page-gutter)]">
         {products.map((product) => (
           <ProductCard key={product.id} product={product} />
         ))}
