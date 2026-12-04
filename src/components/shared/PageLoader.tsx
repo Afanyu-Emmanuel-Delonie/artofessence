@@ -58,12 +58,12 @@ export function PageLoader() {
     <div
       ref={overlayRef}
       aria-hidden="true"
-      className="fixed inset-0 z-[100] flex items-center justify-center bg-espresso"
+      className="fixed inset-0 z-[100] flex items-center justify-center bg-ivory"
     >
       <div className="flex flex-col items-center gap-4">
         <div ref={markRef} className="w-20 md:w-24">
           <Image
-            src="/logo/mark-white.png"
+            src="/logo/mark-black.png"
             alt=""
             width={600}
             height={311}
@@ -77,7 +77,7 @@ export function PageLoader() {
         />
         <p
           ref={wordRef}
-          className="font-sans text-[10px] uppercase tracking-[0.4em] text-ivory/60"
+          className="font-sans text-[10px] uppercase tracking-[0.4em] text-espresso/60"
         >
           Art of Essence
         </p>
