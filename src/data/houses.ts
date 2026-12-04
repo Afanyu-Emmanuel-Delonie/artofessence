@@ -28,6 +28,16 @@ export const houses: House[] = [
   { slug: "scentologia", name: "Scentologia", logo: "/houses/scentologia.jpg", story: "" },
   { slug: "sospiro", name: "Sospiro", logo: "/houses/sospiro.jpg", story: "" },
   { slug: "thameen", name: "Thameen", logo: "/houses/thameen.jpg", story: "" },
-  { slug: "xerjoff", name: "Xerjoff", logo: "/houses/xerjoff.jpg", story: "", featured: true },
+  {
+    slug: "xerjoff",
+    name: "Xerjoff",
+    logo: "/houses/xerjoff.jpg",
+    // TODO: replace with the house's own copy
+    story:
+      "From Turin, Xerjoff composes without restraint: rare oud, saffron and champagne accords layered until the scent feels less worn than lived in. A house for those drawn to maximalism done with precision.",
+    featuredImage: "/images/editorial/xerjoff.png",
+    signatures: ["Alexandria II", "Fierezza", "Avanguardia"],
+    featured: true,
+  },
   { slug: "zilli", name: "Zilli", logo: "/houses/zilli.jpg", story: "" },
 ];

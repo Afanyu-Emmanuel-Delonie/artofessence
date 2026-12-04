@@ -28,7 +28,18 @@ export interface House {
   country?: string;
   founded?: number;
   story: string;
+  featuredImage?: string;
+  signatures?: string[];
   featured?: boolean;
+}
+
+export interface DiscoverySet {
+  slug: string;
+  name: string;
+  image: string;
+  size: string;
+  contents: string[];
+  price: number;
 }
 
 export interface ScentFamily {

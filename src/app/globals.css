@@ -27,6 +27,45 @@ body {
   color: var(--color-espresso);
 }
 
+/* Shared responsive page gutter, driven by one variable so padding and
+   absolute left/right positioning (e.g. carousel controls) stay in sync. */
+:root {
+  --page-gutter: 1rem;
+}
+
+@media (min-width: 40rem) {
+  :root { --page-gutter: 1.5rem; }
+}
+
+@media (min-width: 64rem) {
+  :root { --page-gutter: 2.5rem; }
+}
+
+@media (min-width: 80rem) {
+  :root { --page-gutter: 4rem; }
+}
+
+@media (min-width: 96rem) {
+  :root { --page-gutter: 6rem; }
+}
+
+@media (min-width: 120rem) {
+  :root { --page-gutter: 8rem; }
+}
+
+@utility page-px {
+  padding-left: var(--page-gutter);
+  padding-right: var(--page-gutter);
+}
+
+@utility page-left {
+  left: var(--page-gutter);
+}
+
+@utility page-right {
+  right: var(--page-gutter);
+}
+
 @keyframes marquee {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }

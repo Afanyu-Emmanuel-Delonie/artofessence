@@ -3,18 +3,6 @@ import type { Product } from "@/types";
 // TODO: replace with data from lib/shopify.ts once Shopify is connected
 export const products: Product[] = [
   {
-    id: "1",
-    handle: "geisha-diva",
-    name: "Geisha Diva",
-    houseSlug: "de-gabor-paris",
-    gender: "women",
-    concentration: "parfum",
-    scentFamilySlug: "floral",
-    sizes: [{ ml: 100, price: 505900 }],
-    images: ["/images/products/geisha-diva.jpg"],
-    featured: true,
-  },
-  {
     id: "2",
     handle: "alexandria-ii-100-ml",
     name: "Alexandria II",
