@@ -10,7 +10,7 @@ const highlights = [
 export function BrandStory() {
   return (
     <section className="bg-espresso grid md:grid-cols-2 md:min-h-[85vh]">
-      <div className="order-2 md:order-1 flex flex-col justify-center page-px py-16 md:py-24 gap-8">
+      <div className="order-2 md:order-1 flex flex-col justify-center page-px py-12 md:py-24 gap-8">
         <div>
           <h2 className="font-serif italic text-4xl md:text-5xl text-ivory leading-tight">
             Our Story
@@ -49,7 +49,7 @@ export function BrandStory() {
         </Link>
       </div>
 
-      <div className="order-1 md:order-2 relative h-[50vh] md:h-full overflow-hidden">
+      <div className="order-1 md:order-2 relative h-[50vh] md:h-full overflow-hidden mx-[var(--page-gutter)] md:mx-0">
         <Image
           src="/images/editorial/boutique.jpg"
           alt="The Art of Essence boutique in Kigali"

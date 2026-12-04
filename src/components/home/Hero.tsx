@@ -2,26 +2,23 @@ import Image from "next/image";
 
 export function Hero() {
   return (
-    <section className="relative h-screen flex items-center justify-center">
-      {/* Hero image */}
+    <section className="relative h-[70vh] md:h-screen 2xl:h-[80vh] flex items-center justify-center overflow-hidden">
       <Image
-        src="/images/hero/image.png"
+        src="/images/hero/hero-1.png"
         alt="Art of Essence"
         fill
         className="object-cover"
         priority
       />
 
-      {/* Dark overlay */}
-      <div className="absolute inset-0 bg-black/70" />
+      <div className="absolute inset-0 bg-black/60" />
 
-      {/* Content */}
       <div className="relative z-10 text-center text-ivory page-px flex flex-col items-center gap-6">
         <h1 className="font-serif italic text-5xl md:text-7xl leading-tight">
           The Art of Rare Scent
         </h1>
         <p className="font-sans text-sm tracking-widest text-white/80 max-w-sm">
-          Rare ingredients. Timeless compositions. Crafted for those who seek the extraordinary.
+          Thirty of the world&apos;s most exceptional perfume houses, chosen for you in Kigali.
         </p>
         <a
           href="/shop"

@@ -24,8 +24,8 @@ export function ProductCard({ product }: { product: Product }) {
             sizes="224px"
           />
 
-          {/* Hover actions overlay */}
-          <div className="absolute inset-x-0 bottom-0 flex items-center justify-between px-3 py-3 translate-y-full group-hover:translate-y-0 transition-transform duration-300 bg-gradient-to-t from-espresso/60 to-transparent">
+          {/* Actions overlay: always visible on mobile, hover on desktop */}
+          <div className="absolute inset-x-0 bottom-0 flex items-center justify-between px-3 py-3 md:translate-y-full md:group-hover:translate-y-0 transition-transform duration-300 bg-gradient-to-t from-espresso/60 to-transparent">
             <button
               aria-label={inCart ? "Added to cart" : "Add to cart"}
               onClick={(e) => {
@@ -39,16 +39,18 @@ export function ProductCard({ product }: { product: Product }) {
               {inCart ? <Check size={12} strokeWidth={1.5} /> : <ShoppingBag size={12} strokeWidth={1.5} />}
               {inCart ? "Added to Cart" : "Add to Cart"}
             </button>
-            <button
-              aria-label="Wishlist"
-              onClick={(e) => {
-                e.preventDefault();
-                toggleWishlist(product);
-              }}
-              className={`p-2 bg-white/90 transition-colors duration-300 ${wishlisted ? "text-garnet" : "text-stone hover:text-garnet"}`}
-            >
-              <Heart size={14} strokeWidth={1.5} fill={wishlisted ? "currentColor" : "none"} />
-            </button>
+            {!inCart && (
+              <button
+                aria-label="Wishlist"
+                onClick={(e) => {
+                  e.preventDefault();
+                  toggleWishlist(product);
+                }}
+                className={`p-2 bg-white/90 transition-colors duration-300 ${wishlisted ? "text-garnet" : "text-stone hover:text-garnet"}`}
+              >
+                <Heart size={14} strokeWidth={1.5} fill={wishlisted ? "currentColor" : "none"} />
+              </button>
+            )}
           </div>
         </div>
 

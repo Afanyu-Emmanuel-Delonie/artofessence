@@ -62,8 +62,23 @@ export interface NavLink {
   href: string;
 }
 
+export interface NavColumn {
+  heading: string;
+  links: NavLink[];
+}
+
+export interface NavPromo {
+  label: string;
+  title: string;
+  image: string;
+  href: string;
+}
+
 export interface NavGroup {
   label: string;
   href?: string;
+  type?: "simple" | "mega" | "houses";
   links?: NavLink[];
+  columns?: NavColumn[];
+  promo?: NavPromo;
 }
