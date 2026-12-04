@@ -16,7 +16,7 @@ export function Hero() {
       <div className="absolute inset-0 bg-black/70" />
 
       {/* Content */}
-      <div className="relative z-10 text-center text-ivory px-6 flex flex-col items-center gap-6">
+      <div className="relative z-10 text-center text-ivory page-px flex flex-col items-center gap-6">
         <h1 className="font-serif italic text-5xl md:text-7xl leading-tight">
           The Art of Rare Sent
         </h1>

@@ -14,7 +14,7 @@ export default async function ProductPage({ params }: PageProps<"/product/[handl
   }
 
   return (
-    <main className="px-6 py-20">
+    <main className="page-px py-20">
       <h1 className="font-serif text-3xl">{product.name}</h1>
     </main>
   );
