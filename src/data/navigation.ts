@@ -47,7 +47,7 @@ export const navigation: NavGroup[] = [
     promo: {
       label: "New In",
       title: "The latest arrivals",
-      image: "/images/editorial/xerjoff.png",
+      image: "/images/editorial/xerjoff.jpg",
       href: "/shop?sort=new",
     },
   },

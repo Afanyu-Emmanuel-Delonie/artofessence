@@ -5,7 +5,7 @@ export function Consultation() {
   return (
     <section className="relative h-[70vh] flex items-center justify-center overflow-hidden">
       <Image
-        src="/images/editorial/cta.png"
+        src="/images/editorial/cta.jpg"
         alt="Art of Essence boutique"
         fill
         className="object-cover"

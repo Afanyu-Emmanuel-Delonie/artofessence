@@ -35,7 +35,7 @@ export const houses: House[] = [
     // TODO: replace with the house's own copy
     story:
       "From Turin, Xerjoff composes without restraint: rare oud, saffron and champagne accords layered until the scent feels less worn than lived in. A house for those drawn to maximalism done with precision.",
-    featuredImage: "/images/editorial/xerjoff.png",
+    featuredImage: "/images/editorial/xerjoff.jpg",
     signatures: ["Alexandria II", "Fierezza", "Avanguardia"],
     featured: true,
   },

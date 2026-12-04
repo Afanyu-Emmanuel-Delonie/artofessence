@@ -4,10 +4,11 @@ export function Hero() {
   return (
     <section className="relative h-[70vh] md:h-screen 2xl:h-[80vh] flex items-center justify-center overflow-hidden">
       <Image
-        src="/images/hero/hero-1.png"
+        src="/images/hero/hero-1.jpg"
         alt="Art of Essence"
         fill
         className="object-cover"
+        sizes="100vw"
         priority
       />
 

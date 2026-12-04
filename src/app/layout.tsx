@@ -9,6 +9,7 @@ import { Footer } from "@/components/layout/Footer";
 import { SmoothScroll } from "@/components/shared/SmoothScroll";
 import { SideDrawer } from "@/components/shared/SideDrawer";
 import { BackToTop } from "@/components/shared/BackToTop";
+import { PageLoader } from "@/components/shared/PageLoader";
 
 export const metadata: Metadata = {
   title: "Art of Essence",
@@ -49,6 +50,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${fontSerif.variable} ${fontSans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col" suppressHydrationWarning>
+        <PageLoader />
         <ShopProvider>
           <AnnouncementBar />
           <SmoothScroll>
