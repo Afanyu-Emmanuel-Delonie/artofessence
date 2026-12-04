@@ -17,6 +17,7 @@ interface ShopContextValue {
   drawer: DrawerView;
   addToCart: (product: Product) => void;
   removeFromCart: (handle: string) => void;
+  updateQuantity: (handle: string, quantity: number) => void;
   toggleWishlist: (product: Product) => void;
   isWishlisted: (handle: string) => boolean;
   isInCart: (handle: string) => boolean;
@@ -41,13 +42,20 @@ export function ShopProvider({ children }: { children: ReactNode }) {
             : item
         );
       }
+      setDrawer("cart");
       return [...prev, { product, quantity: 1 }];
     });
-    setDrawer("cart");
   };
 
   const removeFromCart = (handle: string) => {
     setCart((prev) => prev.filter((item) => item.product.handle !== handle));
+  };
+
+  const updateQuantity = (handle: string, quantity: number) => {
+    if (quantity < 1) return removeFromCart(handle);
+    setCart((prev) => prev.map((item) =>
+      item.product.handle === handle ? { ...item, quantity } : item
+    ));
   };
 
   const toggleWishlist = (product: Product) => {
@@ -71,6 +79,7 @@ export function ShopProvider({ children }: { children: ReactNode }) {
         drawer,
         addToCart,
         removeFromCart,
+        updateQuantity,
         toggleWishlist,
         isWishlisted,
         isInCart,

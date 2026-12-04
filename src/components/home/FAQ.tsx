@@ -9,11 +9,11 @@ const link = "underline underline-offset-2 decoration-stone/40 hover:text-espres
 const faqs: { q: string; a: React.ReactNode }[] = [
   {
     q: "What is niche fragrance?",
-    a: <>Niche fragrances are created by independent houses that prioritise artistry over mass appeal. They use rare ingredients, unconventional compositions and smaller production runs — made for those who wear scent as a form of self-expression. <Link href="/houses" className={link}>Explore the houses we carry.</Link></>,
+    a: <>Niche fragrances are created by independent houses that prioritise artistry over mass appeal. They use rare ingredients, unconventional compositions and smaller production runs made for those who wear scent as a form of self-expression. <Link href="/houses" className={link}>Explore the houses we carry.</Link></>,
   },
   {
     q: "How does a scent consultation work?",
-    a: <>You sit one-on-one with one of our specialists — in our Kigali boutique or virtually. We explore your preferences, lifestyle and memories to guide you toward fragrances that feel truly yours. No pressure, no rush. <Link href="/discover/consultation" className={link}>Reserve your session.</Link></>,
+    a: <>You sit one-on-one with one of our specialists in our Kigali boutique or virtually. We explore your preferences, lifestyle and memories to guide you toward fragrances that feel truly yours. No pressure, no rush. <Link href="/discover/consultation" className={link}>Reserve your session.</Link></>,
   },
   {
     q: "Can I try before I buy?",
@@ -21,7 +21,7 @@ const faqs: { q: string; a: React.ReactNode }[] = [
   },
   {
     q: "Do you ship outside Rwanda?",
-    a: <>We currently offer free delivery across Rwanda. International shipping is available — reach out to us directly and we will arrange it for you. <Link href="/boutique" className={link}>Visit our boutique page.</Link></>,
+    a: <>We currently offer free delivery across Rwanda. International shipping is available reach out to us directly and we will arrange it for you. <Link href="/boutique" className={link}>Visit our boutique page.</Link></>,
   },
 ];
 

@@ -2,9 +2,10 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Menu, X, ChevronDown } from "lucide-react";
+import { Menu, X, ChevronDown, MessageCircle } from "lucide-react";
 
 import { navigation } from "@/data/navigation";
+import { contactInfo } from "@/data/footer";
 
 export function MobileMenu({ scrolled }: { scrolled: boolean }) {
   const [open, setOpen] = useState(false);
@@ -38,7 +39,7 @@ export function MobileMenu({ scrolled }: { scrolled: boolean }) {
 
         {/* Panel */}
         <div
-          className={`absolute left-0 top-0 h-full w-full max-w-xs bg-white flex flex-col transition-transform duration-500 ${
+          className={`absolute left-0 top-8 h-[calc(100%-2rem)] w-full max-w-xs bg-white flex flex-col transition-transform duration-500 ${
             open ? "translate-x-0" : "-translate-x-full"
           }`}
         >
@@ -56,7 +57,10 @@ export function MobileMenu({ scrolled }: { scrolled: boolean }) {
                   {group.href ? (
                     <Link
                       href={group.href}
-                      onClick={close}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        close();
+                      }}
                       className="block py-3 font-sans text-sm uppercase tracking-[0.15em] text-espresso"
                     >
                       {group.label}
@@ -84,7 +88,10 @@ export function MobileMenu({ scrolled }: { scrolled: boolean }) {
                             <li key={link.href}>
                               <Link
                                 href={link.href}
-                                onClick={close}
+                                onClick={(e) => {
+                                  e.preventDefault();
+                                  close();
+                                }}
                                 className="block py-2 font-sans text-sm text-stone hover:text-espresso transition-colors duration-300"
                               >
                                 {link.label}
@@ -99,6 +106,18 @@ export function MobileMenu({ scrolled }: { scrolled: boolean }) {
               ))}
             </ul>
           </nav>
+
+          <div className="page-px py-6 border-t border-champagne/60">
+            <a
+              href={contactInfo.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 w-full bg-espresso text-ivory py-3 font-sans text-[11px] uppercase tracking-[0.2em] hover:bg-black transition-colors duration-300"
+            >
+              <MessageCircle size={16} strokeWidth={1.5} />
+              Chat with an Expert
+            </a>
+          </div>
         </div>
       </div>
     </div>

@@ -18,8 +18,8 @@ export async function Footer() {
   return (
     <footer className="w-full overflow-hidden bg-espresso text-ivory/70">
       <div className="page-px py-16">
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-10 pb-12">
-        <div className="col-span-2 md:col-span-1">
+      <div className="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12">
+        <div>
           <p className="font-serif italic text-2xl text-ivory mb-3">Art of Essence</p>
           <p className="font-sans text-sm leading-relaxed">
             We believe in the transformative power of fragrances. Whether it
@@ -28,7 +28,8 @@ export async function Footer() {
           </p>
         </div>
 
-        {footerColumns.map((group) => (
+        <div className="grid grid-cols-2 gap-8 mt-4 md:mt-0 md:contents">
+          {footerColumns.map((group) => (
           <div key={group.label}>
             <p className="font-sans text-xs uppercase tracking-[0.15em] text-champagne mb-4">
               {group.label}
@@ -46,9 +47,8 @@ export async function Footer() {
               ))}
             </ul>
           </div>
-        ))}
-
-        <div>
+          ))}
+          <div>
           <p className="font-sans text-xs uppercase tracking-[0.15em] text-champagne mb-4">
             Get in Touch
           </p>
@@ -78,6 +78,7 @@ export async function Footer() {
               {contactInfo.address}
             </li>
           </ul>
+          </div>
         </div>
       </div>
 
